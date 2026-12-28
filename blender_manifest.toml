@@ -1,0 +1,14 @@
+schema_version = "1.0.0"
+
+id = "ifc_quick_tools"
+version = "1.0.0"
+name = "IFC Quick Tools"
+tagline = "Select, isolate, colour and count IFC elements with Bonsai"
+maintainer = "greamarchitects"
+type = "add-on"
+tags = ["3D View", "Object"]
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "/.git/", "/.gitignore", "/docs/", "/*.zip"]
